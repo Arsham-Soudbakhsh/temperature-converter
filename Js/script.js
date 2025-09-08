@@ -32,3 +32,11 @@ boxCon.addEventListener("blur",()=>{
     
     
 })
+
+//Reset Button
+
+btnReset.addEventListener("click",rest)
+function rest() {
+    result.innerHTML=""
+    boxCon.value=""
+}
