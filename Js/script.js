@@ -40,3 +40,20 @@ function rest() {
     result.innerHTML=""
     boxCon.value=""
 }
+
+// Change Button
+
+btnChange.addEventListener("click",change)
+function change() {
+    if (C.innerHTML==="°C") {
+        C.innerHTML="°F"
+        F.innerHTML="°C"
+        boxCon.placeholder="°F"
+        
+    }else{
+        C.innerHTML="°C"
+        F.innerHTML="°F"
+        boxCon.placeholder="°C"
+
+    }
+}
